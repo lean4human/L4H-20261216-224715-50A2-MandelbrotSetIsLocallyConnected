@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-224715-50A2-MandelbrotSetIsLocallyConnected",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "d90139ae5731a2b32216d447aab4d531f5537aad77601df57ff5dda09e6f3a97",
+      "source": {
+        "revision": "9c4e39ce2e5434d08537c43dd7c9f350589ac94b",
+        "path": "README.md",
+        "sha256": "c80435d0c0d10c6237f8d5d3e0534cfd2c89c2104f16b4b6e9b86ac3ba07565d",
+        "authors": [
+          "Adrien Douady"
+        ],
+        "locator": "Douady, Systèmes dynamiques holomorphes, p. 48, no. 5, Question 4. Schleicher, arXiv:math/9902155v1, p. 3, Section 2, paragraph 2, read with the quadratic specialization on p. 2, Section 1.",
+        "prior_credit": "Douady explicitly posed the quadratic conjecture in his Bourbaki Question 4. Douady and Hubbard stated it jointly as MLC in the Orsay notes. Schleicher stated the conjecture for the Multibrot sets and proved that all parameters in closures of hyperbolic components and all Misiurewicz parameters have singleton fibers (Corollary 5.3 and Theorem 6.4). Proposition 3.5 gives local connectedness at those points. Tan Lei gave a connected-neighborhood basis at each Misiurewicz point of the Mandelbrot set (Theorem 1.1).\n\nDouady 在 Bourbaki 讲稿的问题 4 明确提出二次情形，后来与 Hubbard 在 Orsay 讲义中共同将其写为猜想 MLC。Schleicher 陈述了 Multibrot 集的猜想，且证明双曲分支闭包中的参数及 Misiurewicz 参数均有单点纤维（推论 5.3、定理 6.4），由命题 3.5 得到集合在这些点局部连通。谭蕾证明了 Mandelbrot 集的每个 Misiurewicz 点都有连通邻域基（定理 1.1）。"
+      },
+      "reading": {
+        "en": {
+          "statement": "For each $c\\in\\mathbb{C}$, let $f_c(z)=z^2+c$. Write $z_n(c)=f_c^{\\circ n}(0)$ for the critical orbit starting at $z_0(c)=0$, where $n$ is a nonnegative integer. The Mandelbrot set consists of the parameters for which this orbit is bounded. Equivalently, it consists of the parameters whose critical orbit stays in the closed disk of radius two centered at the origin.\n\n$$M=\\{c\\in\\mathbb{C}\\mid \\forall n\\in\\mathbb{N},\\ |z_n(c)|\\le 2\\}.$$\n\nThe Mandelbrot local connectivity conjecture asserts that $M$ is locally connected in the subspace topology inherited from $\\mathbb{C}$. In other words, for each $c\\in M$ and each relatively open neighborhood $U$ of $c$ in $M$, there is a relatively open connected set $V$ with $c\\in V\\subseteq U$.",
+          "title": "Mandelbrot Local Connectivity Conjecture",
+          "value": "The closed target ties membership directly to the critical orbit and expresses the conjecture using the induced topology on the full parameter set. A proof settles local connectedness at every Mandelbrot parameter."
+        },
+        "zh": {
+          "statement": "对每个 $c\\in\\mathbb{C}$，令 $f_c(z)=z^2+c$。记 $z_n(c)=f_c^{\\circ n}(0)$，其中 $n$ 取遍非负整数。这是从 $z_0(c)=0$ 出发的临界轨道。Mandelbrot 集由使这条轨道有界的参数组成。等价地，这些参数的临界轨道始终落在以原点为圆心、半径为二的闭圆盘内。\n\n$$M=\\{c\\in\\mathbb{C}\\mid \\forall n\\in\\mathbb{N},\\ |z_n(c)|\\le 2\\}.$$\n\nMandelbrot 集局部连通性猜想断言，$M$ 在从 $\\mathbb{C}$ 继承的子空间拓扑下局部连通。也就是说，对每个 $c\\in M$ 和 $c$ 在 $M$ 中的任意相对开邻域 $U$，都存在相对开且连通的集合 $V$，使得 $c\\in V\\subseteq U$。",
+          "title": "Mandelbrot 集局部连通性猜想",
+          "value": "冻结命题直接用临界轨道刻画参数归属，并用整个参数集的诱导拓扑表达局部连通性。若命题成立，Mandelbrot 集在每个参数处都局部连通。"
+        }
+      }
+    }
+  }
 }
